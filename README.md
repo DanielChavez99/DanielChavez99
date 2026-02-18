@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there 👋
+I'm Daniel Chavez, a Software Engineer based in Seattle.
 
-<!--
-**DanielChavez99/DanielChavez99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I mostly work on back-end tools and systems using Java, Spring, and AWS.
 
-Here are some ideas to get you started:
+Outside of my full-time position at Amazon, I like to dabble into game and web development during my free time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-----
+
+### Tools & Tech
+* 🏢 Professional: Java, Spring, AWS, JSP, UNIX, Git
+* 🎮 Game development: Unity, C#
+* 🌐 Web development: TypeScript, React, HTML, CSS
+
+-----
+
+### A bit about me
+* 🇲🇽 Born in Torreón, Coahuila, Mexico
+* ☕ Big into coffee and teas (like many other developers)
+* 🐈 More of a cat person than a dog person
