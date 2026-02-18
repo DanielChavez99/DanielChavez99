@@ -1,7 +1,7 @@
 ### Hi there 👋
 I'm Daniel Chavez, a Software Engineer based in Seattle.
 
-I mostly work on back-end tools and systems using Java, Spring, and AWS.
+I mostly work on back-end tools and distributed systems at scale using Java, Spring, and AWS.
 
 Outside of my full-time position at Amazon, I like to dabble into game and web development during my free time.
 
