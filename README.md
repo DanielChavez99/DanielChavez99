@@ -9,7 +9,7 @@ Outside of my full-time position at Amazon, I like to dabble into game and web d
 
 ### Tools & Tech
 * 🏢 Professional: Java, Spring, AWS, JSP, UNIX, Git
-* 🎮 Game development: Unity, C#
+* 🎮 Game development: Unity, C#, Unreal Engine, C++
 * 🌐 Web development: TypeScript, React, HTML, CSS
 
 -----
